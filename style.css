@@ -1,0 +1,649 @@
+/* ===========================
+RESET
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html,
+body{
+
+width:100%;
+height:100%;
+overflow:hidden;
+
+font-family:'Poppins',sans-serif;
+
+background:#000;
+
+color:#fff;
+
+}
+
+/* ===========================
+BACKGROUND
+=========================== */
+
+body{
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(40,0,30,.75)),
+url("background.jpeg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+animation:bgZoom 20s infinite alternate;
+
+}
+
+@keyframes bgZoom{
+
+from{
+
+background-size:100%;
+
+}
+
+to{
+
+background-size:115%;
+
+}
+
+}
+
+/* ===========================
+SCREEN
+=========================== */
+
+.screen{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+flex-direction:column;
+
+padding:20px;
+
+text-align:center;
+
+}
+
+.hidden{
+
+display:none;
+
+}
+
+/* ===========================
+HEADINGS
+=========================== */
+
+h1{
+
+font-size:45px;
+
+text-shadow:
+
+0 0 15px hotpink,
+0 0 30px deeppink;
+
+margin-bottom:20px;
+
+}
+
+h2{
+
+font-size:30px;
+
+margin-top:20px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+/* ===========================
+INPUT
+=========================== */
+
+input{
+
+width:300px;
+
+padding:15px;
+
+margin:20px;
+
+font-size:18px;
+
+border:none;
+
+outline:none;
+
+border-radius:40px;
+
+text-align:center;
+
+}
+
+/* ===========================
+BUTTONS
+=========================== */
+
+button{
+
+padding:14px 35px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+background:#ff2e7a;
+
+color:#fff;
+
+transition:.3s;
+
+box-shadow:
+0 0 20px #ff2e7a;
+
+margin:10px;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+box-shadow:
+0 0 35px hotpink;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+/* ===========================
+LOADING
+=========================== */
+
+.loader{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.loader h1{
+
+animation:pulse 1.5s infinite;
+
+}
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+/* ===========================
+HEART LOADER
+=========================== */
+
+.heart{
+
+width:70px;
+height:70px;
+
+background:#ff2e7a;
+
+transform:rotate(45deg);
+
+position:relative;
+
+animation:heartbeat 1s infinite;
+
+margin-bottom:35px;
+
+}
+
+.heart::before{
+
+content:"";
+
+position:absolute;
+
+width:70px;
+height:70px;
+
+background:#ff2e7a;
+
+border-radius:50%;
+
+top:-35px;
+left:0;
+
+}
+
+.heart::after{
+
+content:"";
+
+position:absolute;
+
+width:70px;
+height:70px;
+
+background:#ff2e7a;
+
+border-radius:50%;
+
+left:-35px;
+top:0;
+
+}
+
+@keyframes heartbeat{
+
+0%{
+
+transform:rotate(45deg) scale(1);
+
+}
+
+50%{
+
+transform:rotate(45deg) scale(1.2);
+
+}
+
+100%{
+
+transform:rotate(45deg) scale(1);
+
+}
+
+}
+
+
+/* ===========================
+TYPEWRITER
+=========================== */
+
+/* ===========================
+TYPEWRITER
+=========================== */
+
+#typing{
+
+    max-width:800px;
+
+    line-height:1.8;
+
+    padding:20px;
+
+    font-size:40px;
+
+    min-height:120px;
+
+}
+
+/* ===========================
+CARDS
+=========================== */
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+.card{
+
+    width:170px;
+
+    height:240px;
+
+    background:linear-gradient(135deg,#ff4d88,#b30059);
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.5s;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    box-shadow:0 0 30px rgba(255,0,120,.5);
+
+}
+
+.card:hover{
+
+    transform:rotateY(180deg) scale(1.08);
+
+    box-shadow:0 0 40px hotpink;
+
+}
+
+.front{
+
+    font-size:70px;
+
+}
+
+.back{
+
+    margin-top:20px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+LETTER
+=========================== */
+
+.paper{
+
+    width:90%;
+
+    max-width:900px;
+
+    background:#f7e8c5;
+
+    color:#4b2f17;
+
+    padding:45px;
+
+    border-radius:15px;
+
+    border:5px solid #b58b53;
+
+    box-shadow:0 0 50px rgba(0,0,0,.45);
+
+    font-family:'Dancing Script',cursive;
+
+    animation:openPaper 1s ease;
+
+}
+
+.paper h2{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+    color:#4b2f17;
+
+}
+
+.paper p{
+
+    font-size:28px;
+
+    line-height:1.8;
+
+    white-space:pre-line;
+
+}
+
+.paper h3{
+
+    margin-top:35px;
+
+    text-align:right;
+
+    font-size:34px;
+
+}
+
+@keyframes openPaper{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.6) rotateX(-90deg);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1) rotateX(0);
+
+    }
+
+}
+/* ===========================
+LOVE PAGE
+=========================== */
+
+#lovePage{
+    overflow:hidden;
+}
+
+.loveTitle{
+    position:absolute;
+    top:40px;
+    width:100%;
+    text-align:center;
+    z-index:10;
+}
+
+/* ===========================
+MOVIE CREDITS
+=========================== */
+
+.credits{
+    position:absolute;
+    bottom:-100%;
+    width:100%;
+    animation:creditsScroll 20s linear infinite;
+}
+
+.credits p{
+    font-size:34px;
+    font-weight:bold;
+    margin:30px 0;
+
+    text-shadow:
+    0 0 15px hotpink,
+    0 0 30px deeppink;
+}
+
+@keyframes creditsScroll{
+
+    from{
+        bottom:-100%;
+    }
+
+    to{
+        bottom:120%;
+    }
+
+}
+
+/* ===========================
+ENDING PAGE
+=========================== */
+
+#endingPage h1{
+    font-size:55px;
+}
+
+#endingPage h2{
+    margin-top:20px;
+}
+
+#endingPage p{
+    margin-top:25px;
+    font-size:22px;
+}
+
+/* ===========================
+FLOATING HEARTS
+=========================== */
+
+.floatingHeart{
+
+    position:fixed;
+
+    color:#ff2e7a;
+
+    pointer-events:none;
+
+    animation:heartFall 6s linear forwards;
+
+}
+
+@keyframes heartFall{
+
+0%{
+
+transform:
+translateY(-100px)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+h1{
+font-size:30px;
+}
+
+h2{
+font-size:22px;
+}
+
+#typing{
+font-size:24px;
+}
+
+.card{
+width:120px;
+height:170px;
+}
+
+.front{
+font-size:50px;
+}
+
+.back{
+font-size:18px;
+}
+
+.paper{
+padding:25px;
+}
+
+.paper p{
+font-size:20px;
+line-height:1.7;
+}
+
+.paper h2{
+font-size:30px;
+}
+
+.paper h3{
+font-size:26px;
+}
+
+.credits p{
+font-size:22px;
+}
+
+button{
+font-size:16px;
+padding:12px 25px;
+}
+
+input{
+width:240px;
+}
+
+}

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Our Forever ❤️</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Loading -->
+
+<section id="loading"
+class="screen">
+
+<div class="loader">
+
+<div class="heart"></div>
+
+<h1>
+
+Loading Our Love Story...
+
+</h1>
+
+</div>
+
+</section>
+
+
+
+<!-- Password -->
+
+<section
+id="passwordPage"
+class="screen hidden">
+
+<h1>
+
+🔒 Enter Password 
+
+</h1>
+
+<p>
+
+Only My Cutie Can Open It ❤️
+
+</p>
+
+<input
+type="password"
+id="password"
+
+placeholder="Enter Password">
+
+<button
+onclick="checkPassword()">
+
+Unlock ❤️
+
+</button>
+
+</section>
+
+
+
+<!-- Access Granted -->
+
+<section
+id="accessPage"
+class="screen hidden">
+
+<h1
+id="typing">
+
+</h1>
+
+<button
+
+id="nextButton"
+
+class="hidden"
+
+onclick="openGiftPage()">
+
+Next ❤️
+
+</button>
+
+</section>
+
+
+
+<!-- Gift Page -->
+
+<section
+id="giftPage"
+class="screen hidden">
+
+<h1>
+
+Your Patidev Wants To Give You Something Didi u want to receive?? ❤️
+
+</h1>
+
+<div class="buttons">
+
+<button
+onclick="openCards()">
+
+YES ❤️
+
+</button>
+
+<button
+
+id="noBtn"
+
+onmouseover="moveNo()">
+
+NO 😄
+
+</button>
+
+</div>
+
+</section>
+<!-- 3 Cards -->
+
+<section
+id="cardPage"
+class="screen hidden">
+
+<h1>
+
+Select One Gift ❤️
+
+</h1>
+
+<div class="cards">
+
+<div
+class="card"
+
+onclick="showKiss()">
+
+<div class="front">
+
+💋
+
+</div>
+
+<div class="back">
+
+Kiss
+
+</div>
+
+</div>
+
+
+
+<div
+class="card"
+
+onclick="showHug()">
+
+<div class="front">
+
+🤗
+
+</div>
+
+<div class="back">
+
+Hug
+
+</div>
+
+</div>
+
+
+
+<div
+class="card"
+
+onclick="showLetter()">
+
+<div class="front">
+
+💌
+
+</div>
+
+<div class="back">
+
+Letter
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Letter -->
+
+<section
+
+id="letterPage"
+
+class="screen hidden">
+
+<div class="paper">
+
+<h2>
+
+My Wifey ❤️
+
+</h2>
+
+<p>
+
+Hum ek dusre ko tab mile
+jab hum ek dusre ko
+dhundh bhi nahi rahe the...
+
+Shayad ye sirf kismat nahi thi...
+
+Bhagwan ne hame milaya.
+
+Main apke saath
+apni puri zindagi
+bitana chahta hun.
+
+Apki har khushi me...
+
+Apke har gam me...
+
+Har ups and down me...
+
+Main hamesha
+apke saath khada rahunga.
+
+I Love You So So So Much
+My Wifey ❤️
+
+Kya aap meri maa ki bahu
+aur hamare bachhon ki mummy
+bankar meri puri zindagi
+mere saath bitayengi?
+
+</p>
+
+<h3>
+
+Forever Yours ❤️
+
+Your Patidev 💍
+
+</h3>
+
+</div>
+
+<button
+onclick="openLovePage()">
+
+Continue ❤️
+
+</button>
+
+</section>
+<!-- Love Page -->
+
+<section
+id="lovePage"
+class="screen hidden">
+
+<h1 class="loveTitle">
+
+Happy Girlfirend Day my love i love u so much😘
+
+</h1>
+
+<div class="credits">
+
+<p>❤️ My Princess ❤️</p>
+
+<p>👑 My Rani Saheba 👑</p>
+
+<p>😘 My Gol Matol😁</p>
+
+<p>💕 My Wifey 💕</p>
+
+<p>🥰 My Cutie 🥰</p>
+
+<p>🌍 My Whole World 🌍</p>
+
+<p>💖 My Happiness 💖</p>
+
+<p>🌹 My Forever 🌹</p>
+<P>😘 Mo Dhana😘</P>
+<p>💖Mo Gelu 😘</p>
+<p>💖Mo Mamun😁</p>
+<p>🌹Mo ladli wifey sofee😁😁</p>
+<p>YOUR THE BEST GIRLFIRND IN THE WORLD🌍😘</p>
+</div>
+<h2 id="bestGF" class="hidden">
+You are the best girlfriend in the world 🌍😘
+</h2>
+
+</section>
+
+
+
+<!-- Final Proposal -->
+
+<section
+id="proposalPage"
+class="screen hidden">
+
+<h1>
+
+Main meri puri zindagi...
+
+Aapke naam kar chuka hun me apki gulami ke liye tayar hun😁❤️
+
+</h1>
+
+<h2>
+
+Kya aap meri maa ki bahu ❤️
+
+Aur hamare bachhon ki mummy ❤️
+
+Bankar meri puri zindagi
+
+Mere saath bitayengi😁?
+
+</h2>
+
+<div class="buttons">
+
+<button
+onclick="acceptLove()">
+
+Qubool Hai ❤️
+
+</button>
+
+<button
+
+id="lastNo"
+
+onmouseover="moveLastNo()">
+
+Nahi 😄
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<!-- Ending -->
+
+<section
+id="endingPage"
+class="screen hidden">
+
+<h1>
+
+❤️ Forever Together ❤️
+
+</h1>
+
+<h2>
+
+I Love You So Much
+
+My Cutie ❤️😘
+
+</h2>
+
+<p>
+
+Thank You For Accepting
+
+My Love 💍
+
+</p>
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
